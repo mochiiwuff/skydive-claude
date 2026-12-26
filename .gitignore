@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+mains.exe
+essai.exe
+journal.txt
+config.json
+mes_commandes.json
+*.tmp
+modeles/
+notes*.txt
+*.wav
+ponts/blender.*
+ponts/after.*

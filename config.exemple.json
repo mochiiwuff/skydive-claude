@@ -1,0 +1,23 @@
+{
+  "cerveau": "claude",
+  "modele_claude": "claude-sonnet-5-6",
+  "effort_claude": "medium",
+  "serveur_local": "C:/llama.cpp/llama-server.exe",
+  "modele_local": "modeles/qwen3.5-9b/modele.gguf",
+  "modele_e4b": "modeles/gemma-e4b/modele.gguf",
+  "modele_12b": "modeles/gemma-12b/modele.gguf",
+  "voix": "Paul",
+  "vitesse_voix": 3,
+  "micro": "",
+  "modele_ecoute": "large-v3-turbo",
+  "faisceau": 3,
+  "silence_ms": 550,
+  "discussion_ms": 850,
+  "hesitation_ms": 1150,
+  "conversation_s": 12,
+  "souris_visible": true,
+  "navigateur": "Microsoft Edge",
+  "journal_paroles": false,
+  "connexion_proposee": false,
+  "outil_fichiers": ""
+}

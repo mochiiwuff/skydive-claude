@@ -1,0 +1,8 @@
+PySide6
+pywin32
+numpy
+sounddevice
+mss
+faster-whisper
+ctranslate2
+torch
